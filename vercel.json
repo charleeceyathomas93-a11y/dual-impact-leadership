@@ -1,0 +1,18 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/about-us", "destination": "/about/", "permanent": true },
+    { "source": "/about-us/", "destination": "/about/", "permanent": true },
+    { "source": "/programs-certification", "destination": "/programs/", "permanent": true },
+    { "source": "/programs-certification/", "destination": "/programs/", "permanent": true },
+    { "source": "/core-values", "destination": "/about/#values", "permanent": true },
+    { "source": "/core-values/", "destination": "/about/#values", "permanent": true },
+    { "source": "/contact-us", "destination": "/contact/", "permanent": true },
+    { "source": "/contact-us/", "destination": "/contact/", "permanent": true },
+    { "source": "/privacy-policy/", "destination": "/", "permanent": false },
+    { "source": "/terms-of-service/", "destination": "/", "permanent": false }
+  ],
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }] }
+  ]
+}
